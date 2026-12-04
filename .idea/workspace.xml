@@ -4,15 +4,25 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
+    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add CNN training workflow to PyTorch notebook&#10;&#10;Add a tooth classifier, training step, and image augmentation pipeline; clean up comments in the feature-extractor example and update IDE workspace metadata.">
+      <change afterPath="$PROJECT_DIR$/1.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/old_things/script1.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Datasets &amp; DataLoaders.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Datasets &amp; DataLoaders.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/script.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/script.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Datasets &amp; DataLoaders.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/old_things/Datasets &amp; DataLoaders.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Quickstart.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/old_things/Quickstart.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/script.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/old_things/script.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -31,61 +41,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3329946743795201E-241" />
-      <entry key="MS500" value="6.950571537848793E-49" />
-      <entry key="S2" value="1.3086310610224263E-12" />
-      <entry key="S5" value="2.625752231123929E-5" />
-      <entry key="S10" value="0.007228626978709433" />
-      <entry key="S30" value="0.3909321508910262" />
-      <entry key="S60" value="1.958787613032835" />
-      <entry key="M2" value="6.145357339202836" />
-      <entry key="M5" value="13.834122492308254" />
-      <entry key="M10" value="18.505470915083382" />
-      <entry key="M15" value="20.435032280017023" />
-      <entry key="M30" value="22.590371904958396" />
-      <entry key="H1" value="23.761475143311394" />
-      <entry key="H2" value="24.372055860136214" />
-      <entry key="H4" value="24.683824871028794" />
-      <entry key="D1" value="24.946995353173136" />
-      <entry key="W1" value="24.992420308394397" />
-    </decayedCancelled>
-    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000034493343644" />
-      <entry key="S5" value="1.009221748396725" />
-      <entry key="S10" value="1.1339817346079284" />
-      <entry key="S30" value="1.82869041638653" />
-      <entry key="S60" value="2.491609533510671" />
-      <entry key="M2" value="3.4511946617129814" />
-      <entry key="M5" value="4.931003894858204" />
-      <entry key="M10" value="5.799499826226029" />
-      <entry key="M15" value="6.156515819756385" />
-      <entry key="M30" value="6.554847350014271" />
-      <entry key="H1" value="6.771197662858647" />
-      <entry key="H2" value="6.883992897361292" />
-      <entry key="H4" value="6.94158860479457" />
-      <entry key="D1" value="6.990207573970538" />
-      <entry key="W1" value="6.998599674127118" />
+      <entry key="S2" value="1.0000000000092866" />
+      <entry key="S5" value="1.000057505880357" />
+      <entry key="S10" value="1.0122108083047465" />
+      <entry key="S30" value="1.5235129930632216" />
+      <entry key="S60" value="2.7761641855361288" />
+      <entry key="M2" value="6.033659050447569" />
+      <entry key="M5" value="14.013527962738937" />
+      <entry key="M10" value="20.503898084150183" />
+      <entry key="M15" value="24.030515123666618" />
+      <entry key="M30" value="30.893814269732776" />
+      <entry key="H1" value="39.13867171203556" />
+      <entry key="H2" value="46.52159224809877" />
+      <entry key="H4" value="51.61414653969057" />
+      <entry key="D1" value="56.83144597252144" />
+      <entry key="W1" value="57.830298091914266" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.3348512903203334E-74" />
+      <entry key="S2" value="3.4253174679063806E-19" />
+      <entry key="S5" value="4.683507050149215E-8" />
+      <entry key="S10" value="2.789645986047039E-4" />
+      <entry key="S30" value="0.10117559643860276" />
+      <entry key="S60" value="0.45121889808615173" />
+      <entry key="M2" value="1.0848747879134673" />
+      <entry key="M5" value="3.129751099751713" />
+      <entry key="M10" value="5.7245054656160566" />
+      <entry key="M15" value="7.4017592596821205" />
+      <entry key="M30" value="10.49045028044935" />
+      <entry key="H1" value="13.653800307840537" />
+      <entry key="H2" value="16.22930995660198" />
+      <entry key="H4" value="17.92835762949711" />
+      <entry key="D1" value="19.62492351761549" />
+      <entry key="W1" value="19.945630084378895" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.8277223568431733E-5" />
-      <entry key="MS500" value="0.12310830536194382" />
-      <entry key="S2" value="0.592342094336224" />
-      <entry key="S5" value="0.8169623601429379" />
-      <entry key="S10" value="1.015399193944575" />
-      <entry key="S30" value="2.117978665006505" />
-      <entry key="S60" value="4.352585255561171" />
-      <entry key="M2" value="9.499511023902954" />
-      <entry key="M5" value="18.693771939541506" />
-      <entry key="M10" value="24.259704305989395" />
-      <entry key="M15" value="26.558755244405127" />
-      <entry key="M30" value="29.12736924201336" />
-      <entry key="H1" value="30.52335428760463" />
-      <entry key="H2" value="31.251287094605704" />
-      <entry key="H4" value="31.623006523004417" />
-      <entry key="D1" value="31.93679809536916" />
-      <entry key="W1" value="31.990962058868067" />
+      <entry key="MS100" value="1.4015209678935887E-14" />
+      <entry key="MS500" value="0.0016955863820332865" />
+      <entry key="S2" value="0.20292239524710293" />
+      <entry key="S5" value="0.5283948963574311" />
+      <entry key="S10" value="0.7359037483291972" />
+      <entry key="S30" value="1.4573792230055513" />
+      <entry key="S60" value="3.070526007066111" />
+      <entry key="M2" value="6.976629993146718" />
+      <entry key="M5" value="17.019649094214575" />
+      <entry key="M10" value="26.13260505652536" />
+      <entry key="M15" value="31.35546828799342" />
+      <entry key="M30" value="41.33526617555512" />
+      <entry key="H1" value="52.76303939283928" />
+      <entry key="H2" value="62.73425369203451" />
+      <entry key="H4" value="69.53355191534186" />
+      <entry key="D1" value="76.4547737036825" />
+      <entry key="W1" value="77.77569741466537" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -97,24 +107,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Projects/torch_learning&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "D:/Projects/torch_learning",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.com.intellij.jupyter.core.jupyter.settings.ui.JupyterNotebooksColorSettingsPage"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Projects\torch_learning\old_things" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -135,7 +152,8 @@
       <workItem from="1796389917127" duration="436000" />
       <workItem from="1796390375382" duration="1349000" />
       <workItem from="1796391852206" duration="818000" />
-      <workItem from="1796392713369" duration="3099000" />
+      <workItem from="1796392713369" duration="5266000" />
+      <workItem from="1796404007030" duration="4393000" />
     </task>
     <task id="LOCAL-00001" summary="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
       <option name="closed" value="true" />
@@ -145,7 +163,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796392071907</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="feat: add CNN training workflow to PyTorch notebook&#10;&#10;Add a tooth classifier, training step, and image augmentation pipeline; clean up comments in the feature-extractor example and update IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1796396112306</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796396112306</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -164,6 +190,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders" />
+    <MESSAGE value="feat: add CNN training workflow to PyTorch notebook&#10;&#10;Add a tooth classifier, training step, and image augmentation pipeline; clean up comments in the feature-extractor example and update IDE workspace metadata." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add CNN training workflow to PyTorch notebook&#10;&#10;Add a tooth classifier, training step, and image augmentation pipeline; clean up comments in the feature-extractor example and update IDE workspace metadata." />
   </component>
 </project>
