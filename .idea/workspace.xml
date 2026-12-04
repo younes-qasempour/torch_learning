@@ -4,12 +4,10 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/torch_learning.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/torch_learning.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Quickstart.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Quickstart.ipynb" afterDir="false" />
+    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Datasets &amp; DataLoaders.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Datasets &amp; DataLoaders.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/script.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/script.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,61 +31,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000084653432622" />
-      <entry key="MS500" value="1.0967228120963994" />
-      <entry key="S2" value="1.5576763517710046" />
-      <entry key="S5" value="1.7916858658712718" />
-      <entry key="S10" value="1.8897673099587733" />
-      <entry key="S30" value="1.9618163348662456" />
-      <entry key="S60" value="1.9807223536079135" />
-      <entry key="M2" value="1.990314270122325" />
-      <entry key="M5" value="1.9961143919229893" />
-      <entry key="M10" value="1.9980553050422554" />
-      <entry key="M15" value="1.9987031161269626" />
-      <entry key="M30" value="1.9993513476885707" />
-      <entry key="H1" value="1.9996756212334934" />
-      <entry key="H2" value="1.999837797461915" />
-      <entry key="H4" value="1.9999188954419829" />
-      <entry key="D1" value="1.9999864821168392" />
-      <entry key="W1" value="1.9999980688626464" />
+      <entry key="MS100" value="1.3329946743795201E-241" />
+      <entry key="MS500" value="6.950571537848793E-49" />
+      <entry key="S2" value="1.3086310610224263E-12" />
+      <entry key="S5" value="2.625752231123929E-5" />
+      <entry key="S10" value="0.007228626978709433" />
+      <entry key="S30" value="0.3909321508910262" />
+      <entry key="S60" value="1.958787613032835" />
+      <entry key="M2" value="6.145357339202836" />
+      <entry key="M5" value="13.834122492308254" />
+      <entry key="M10" value="18.505470915083382" />
+      <entry key="M15" value="20.435032280017023" />
+      <entry key="M30" value="22.590371904958396" />
+      <entry key="H1" value="23.761475143311394" />
+      <entry key="H2" value="24.372055860136214" />
+      <entry key="H4" value="24.683824871028794" />
+      <entry key="D1" value="24.946995353173136" />
+      <entry key="W1" value="24.992420308394397" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000034493343644" />
+      <entry key="S5" value="1.009221748396725" />
+      <entry key="S10" value="1.1339817346079284" />
+      <entry key="S30" value="1.82869041638653" />
+      <entry key="S60" value="2.491609533510671" />
+      <entry key="M2" value="3.4511946617129814" />
+      <entry key="M5" value="4.931003894858204" />
+      <entry key="M10" value="5.799499826226029" />
+      <entry key="M15" value="6.156515819756385" />
+      <entry key="M30" value="6.554847350014271" />
+      <entry key="H1" value="6.771197662858647" />
+      <entry key="H2" value="6.883992897361292" />
+      <entry key="H4" value="6.94158860479457" />
+      <entry key="D1" value="6.990207573970538" />
+      <entry key="W1" value="6.998599674127118" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8705572512670203" />
-      <entry key="MS500" value="1.0649245977674626" />
-      <entry key="S2" value="1.5442360320735948" />
-      <entry key="S5" value="1.7851943647122628" />
-      <entry key="S10" value="1.8862875300324398" />
-      <entry key="S30" value="1.9605990692099837" />
-      <entry key="S60" value="1.980106195417157" />
-      <entry key="M2" value="1.9900042818575545" />
-      <entry key="M5" value="1.9959899348121237" />
-      <entry key="M10" value="1.9979929992171952" />
-      <entry key="M15" value="1.9986615617167836" />
-      <entry key="M30" value="1.999330561881128" />
-      <entry key="H1" value="1.9996652261781298" />
-      <entry key="H2" value="1.999832599396191" />
-      <entry key="H4" value="1.9999162962745938" />
-      <entry key="D1" value="1.9999860489035883" />
-      <entry key="W1" value="1.9999980069745815" />
+      <entry key="MS100" value="2.8277223568431733E-5" />
+      <entry key="MS500" value="0.12310830536194382" />
+      <entry key="S2" value="0.592342094336224" />
+      <entry key="S5" value="0.8169623601429379" />
+      <entry key="S10" value="1.015399193944575" />
+      <entry key="S30" value="2.117978665006505" />
+      <entry key="S60" value="4.352585255561171" />
+      <entry key="M2" value="9.499511023902954" />
+      <entry key="M5" value="18.693771939541506" />
+      <entry key="M10" value="24.259704305989395" />
+      <entry key="M15" value="26.558755244405127" />
+      <entry key="M30" value="29.12736924201336" />
+      <entry key="H1" value="30.52335428760463" />
+      <entry key="H2" value="31.251287094605704" />
+      <entry key="H4" value="31.623006523004417" />
+      <entry key="D1" value="31.93679809536916" />
+      <entry key="W1" value="31.990962058868067" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -99,24 +97,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "D:/Projects/torch_learning",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Projects/torch_learning&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -136,10 +134,36 @@
       <workItem from="1796389721506" duration="177000" />
       <workItem from="1796389917127" duration="436000" />
       <workItem from="1796390375382" duration="1349000" />
+      <workItem from="1796391852206" duration="818000" />
+      <workItem from="1796392713369" duration="3099000" />
     </task>
+    <task id="LOCAL-00001" summary="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
+      <option name="closed" value="true" />
+      <created>1796392071907</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796392071907</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders" />
   </component>
 </project>
