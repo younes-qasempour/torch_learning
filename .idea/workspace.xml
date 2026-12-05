@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add custom PyTorch dataset lesson&#10;&#10;Add OPG dataset examples for on-demand image loading, preprocessing, and multi-label targets, plus a verified clinic dataset exercise. Update IDE workspace metadata.">
+    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add DataLoader performance lesson&#10;&#10;Add OPG batching examples covering worker settings, pinned memory, dropped batches, and non-blocking GPU transfers. Update IDE workspace metadata.">
       <change afterPath="$PROJECT_DIR$/Module 2, Lesson 2.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Module 2, Lesson 3.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Module 2, Lesson 1.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Module 2, Lesson 1.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,60 +39,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000004158336413" />
-      <entry key="S2" value="1.0357951185413317" />
-      <entry key="S5" value="1.5493774360710644" />
-      <entry key="S10" value="2.7196878857477094" />
-      <entry key="S30" value="5.8820711419442935" />
-      <entry key="S60" value="9.074399337427769" />
-      <entry key="M2" value="13.797272173768542" />
-      <entry key="M5" value="20.23744545104934" />
-      <entry key="M10" value="24.14039506870776" />
-      <entry key="M15" value="26.84109518259481" />
-      <entry key="M30" value="35.2441331271622" />
-      <entry key="H1" value="50.9596031074581" />
-      <entry key="H2" value="70.31743144306724" />
-      <entry key="H4" value="86.73122954071825" />
-      <entry key="D1" value="106.24594198423364" />
-      <entry key="W1" value="110.30079037523846" />
+      <entry key="MS500" value="1.0000000000007427" />
+      <entry key="S2" value="1.000928378053846" />
+      <entry key="S5" value="1.0613054832863174" />
+      <entry key="S10" value="1.2553803623974946" />
+      <entry key="S30" value="1.9293822003552505" />
+      <entry key="S60" value="2.693133157033787" />
+      <entry key="M2" value="3.5120895070810914" />
+      <entry key="M5" value="4.353687109612979" />
+      <entry key="M10" value="5.482114179739307" />
+      <entry key="M15" value="7.280606235892577" />
+      <entry key="M30" value="15.115826730521945" />
+      <entry key="H1" value="32.488228812768945" />
+      <entry key="H2" value="57.938429839753276" />
+      <entry key="H4" value="82.69764735538219" />
+      <entry key="D1" value="115.4994962252761" />
+      <entry key="W1" value="122.73780865986038" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="8.064942213399913E-255" />
-      <entry key="MS500" value="1.5181694642769153E-51" />
-      <entry key="S2" value="1.9739230902148964E-13" />
-      <entry key="S5" value="8.304288182046283E-6" />
-      <entry key="S10" value="0.0030273323809941913" />
-      <entry key="S30" value="0.19531350554485893" />
-      <entry key="S60" value="0.6075239912325556" />
-      <entry key="M2" value="1.0940989156967096" />
-      <entry key="M5" value="1.5683868721201093" />
-      <entry key="M10" value="1.7765389310259856" />
-      <entry key="M15" value="1.9230589934845856" />
-      <entry key="M30" value="3.0662928075484888" />
-      <entry key="H1" value="6.700597369976316" />
-      <entry key="H2" value="12.011365592376006" />
-      <entry key="H4" value="16.77299454911545" />
-      <entry key="D1" value="22.573143319174065" />
-      <entry key="W1" value="23.789883212894026" />
+      <entry key="MS100" value="2.4056132917328396E-50" />
+      <entry key="MS500" value="1.1919146641488684E-10" />
+      <entry key="S2" value="0.0033041616843323507" />
+      <entry key="S5" value="0.10177123140428601" />
+      <entry key="S10" value="0.3193626017939282" />
+      <entry key="S30" value="0.7535429057987513" />
+      <entry key="S60" value="1.0916681942992486" />
+      <entry key="M2" value="1.4240214342403645" />
+      <entry key="M5" value="1.7361040214912473" />
+      <entry key="M10" value="1.9504364864645773" />
+      <entry key="M15" value="2.1601701434744385" />
+      <entry key="M30" value="2.967510313293771" />
+      <entry key="H1" value="5.556926734414742" />
+      <entry key="H2" value="10.732925613439548" />
+      <entry key="H4" value="16.52660916340947" />
+      <entry key="D1" value="24.788098634310803" />
+      <entry key="W1" value="26.670094885650254" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0020220018043776897" />
-      <entry key="MS500" value="0.2891720874314741" />
-      <entry key="S2" value="0.7520096879886353" />
-      <entry key="S5" value="1.2705723458405154" />
-      <entry key="S10" value="2.350818722418462" />
-      <entry key="S30" value="5.741724572542792" />
-      <entry key="S60" value="9.413800832484041" />
-      <entry key="M2" value="14.687402167905812" />
-      <entry key="M5" value="21.687470185081413" />
-      <entry key="M10" value="25.847132685028136" />
-      <entry key="M15" value="28.712985914545673" />
-      <entry key="M30" value="38.27650761527367" />
-      <entry key="H1" value="57.634262660224486" />
-      <entry key="H2" value="82.31015623968082" />
-      <entry key="H4" value="103.49252079625829" />
-      <entry key="D1" value="128.8166691301293" />
-      <entry key="W1" value="134.09031472508093" />
+      <entry key="MS100" value="3.256893770109167E-7" />
+      <entry key="MS500" value="0.05041510996301059" />
+      <entry key="S2" value="0.47606628319989525" />
+      <entry key="S5" value="0.864871478639895" />
+      <entry key="S10" value="1.3588877235298078" />
+      <entry key="S30" value="2.558234409451988" />
+      <entry key="S60" value="3.697555091365332" />
+      <entry key="M2" value="4.879243601624027" />
+      <entry key="M5" value="6.061757812832725" />
+      <entry key="M10" value="7.415927987459404" />
+      <entry key="M15" value="9.426940195993405" />
+      <entry key="M30" value="18.069669336616617" />
+      <entry key="H1" value="38.02970920152195" />
+      <entry key="H2" value="68.6568039053423" />
+      <entry key="H4" value="99.2135753547895" />
+      <entry key="D1" value="140.2850582306067" />
+      <entry key="W1" value="149.40751732180723" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -152,7 +152,7 @@
       <workItem from="1796392713369" duration="5266000" />
       <workItem from="1796404007030" duration="4831000" />
       <workItem from="1796422117097" duration="3097000" />
-      <workItem from="1796468149093" duration="5818000" />
+      <workItem from="1796468149093" duration="7815000" />
     </task>
     <task id="LOCAL-00001" summary="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
       <option name="closed" value="true" />
@@ -186,7 +186,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796472600804</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="feat: add custom PyTorch dataset lesson&#10;&#10;Add OPG dataset examples for on-demand image loading, preprocessing, and multi-label targets, plus a verified clinic dataset exercise. Update IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1796475391956</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796475391956</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -208,6 +216,7 @@
     <MESSAGE value="feat: add CNN training workflow to PyTorch notebook&#10;&#10;Add a tooth classifier, training step, and image augmentation pipeline; clean up comments in the feature-extractor example and update IDE workspace metadata." />
     <MESSAGE value="feat: add tensor layout lesson and organize notebooks&#10;&#10;Move existing tutorial notebooks into `old_things`, add a ResNet transfer-learning example and `1.ipynb`, and update IDE workspace metadata." />
     <MESSAGE value="feat: add autograd and custom dataset lessons&#10;&#10;Add a tensor layout conversion exercise to Module 1, Lesson 1, and update IDE workspace metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add autograd and custom dataset lessons&#10;&#10;Add a tensor layout conversion exercise to Module 1, Lesson 1, and update IDE workspace metadata." />
+    <MESSAGE value="feat: add custom PyTorch dataset lesson&#10;&#10;Add OPG dataset examples for on-demand image loading, preprocessing, and multi-label targets, plus a verified clinic dataset exercise. Update IDE workspace metadata." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add custom PyTorch dataset lesson&#10;&#10;Add OPG dataset examples for on-demand image loading, preprocessing, and multi-label targets, plus a verified clinic dataset exercise. Update IDE workspace metadata." />
   </component>
 </project>
