@@ -4,13 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add CNN training workflow to PyTorch notebook&#10;&#10;Add a tooth classifier, training step, and image augmentation pipeline; clean up comments in the feature-extractor example and update IDE workspace metadata.">
-      <change afterPath="$PROJECT_DIR$/1.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/old_things/script1.ipynb" afterDir="false" />
+    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add tensor layout lesson and organize notebooks&#10;&#10;Move existing tutorial notebooks into `old_things`, add a ResNet transfer-learning example and `1.ipynb`, and update IDE workspace metadata.">
+      <change afterPath="$PROJECT_DIR$/Module 1, Lesson 2.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Module 2, Lesson 1.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Datasets &amp; DataLoaders.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/old_things/Datasets &amp; DataLoaders.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Quickstart.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/old_things/Quickstart.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/script.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/old_things/script.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Module 1, Lesson 1.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Module 1, Lesson 1.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,60 +40,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000092866" />
-      <entry key="S5" value="1.000057505880357" />
-      <entry key="S10" value="1.0122108083047465" />
-      <entry key="S30" value="1.5235129930632216" />
-      <entry key="S60" value="2.7761641855361288" />
-      <entry key="M2" value="6.033659050447569" />
-      <entry key="M5" value="14.013527962738937" />
-      <entry key="M10" value="20.503898084150183" />
-      <entry key="M15" value="24.030515123666618" />
-      <entry key="M30" value="30.893814269732776" />
-      <entry key="H1" value="39.13867171203556" />
-      <entry key="H2" value="46.52159224809877" />
-      <entry key="H4" value="51.61414653969057" />
-      <entry key="D1" value="56.83144597252144" />
-      <entry key="W1" value="57.830298091914266" />
+      <entry key="MS500" value="1.0000007898050893" />
+      <entry key="S2" value="1.0298126110659578" />
+      <entry key="S5" value="1.2508820359770896" />
+      <entry key="S10" value="1.6083760027076002" />
+      <entry key="S30" value="2.960363769075843" />
+      <entry key="S60" value="4.869979230387463" />
+      <entry key="M2" value="7.805735461385005" />
+      <entry key="M5" value="11.657385324821213" />
+      <entry key="M10" value="14.386574125513475" />
+      <entry key="M15" value="17.207883840139" />
+      <entry key="M30" value="26.679363202800126" />
+      <entry key="H1" value="41.31361494898144" />
+      <entry key="H2" value="56.32877748775221" />
+      <entry key="H4" value="67.67092010854898" />
+      <entry key="D1" value="80.1041849528357" />
+      <entry key="W1" value="82.57695801682507" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.3348512903203334E-74" />
-      <entry key="S2" value="3.4253174679063806E-19" />
-      <entry key="S5" value="4.683507050149215E-8" />
-      <entry key="S10" value="2.789645986047039E-4" />
-      <entry key="S30" value="0.10117559643860276" />
-      <entry key="S60" value="0.45121889808615173" />
-      <entry key="M2" value="1.0848747879134673" />
-      <entry key="M5" value="3.129751099751713" />
-      <entry key="M10" value="5.7245054656160566" />
-      <entry key="M15" value="7.4017592596821205" />
-      <entry key="M30" value="10.49045028044935" />
-      <entry key="H1" value="13.653800307840537" />
-      <entry key="H2" value="16.22930995660198" />
-      <entry key="H4" value="17.92835762949711" />
-      <entry key="D1" value="19.62492351761549" />
-      <entry key="W1" value="19.945630084378895" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="9.324489794992465E-200" />
+      <entry key="S10" value="4.2716584503607167E-100" />
+      <entry key="S30" value="1.2261554827772696E-33" />
+      <entry key="S60" value="5.704667656854348E-17" />
+      <entry key="M2" value="1.4512461176584606E-8" />
+      <entry key="M5" value="0.0023566867737757377" />
+      <entry key="M10" value="0.16491507906557798" />
+      <entry key="M15" value="0.7228840207566106" />
+      <entry key="M30" value="3.4616364603025906" />
+      <entry key="H1" value="8.239527515213114" />
+      <entry key="H2" value="13.224895945591065" />
+      <entry key="H4" value="16.97374026833189" />
+      <entry key="D1" value="21.054174774730356" />
+      <entry key="W1" value="21.861932944600657" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4015209678935887E-14" />
-      <entry key="MS500" value="0.0016955863820332865" />
-      <entry key="S2" value="0.20292239524710293" />
-      <entry key="S5" value="0.5283948963574311" />
-      <entry key="S10" value="0.7359037483291972" />
-      <entry key="S30" value="1.4573792230055513" />
-      <entry key="S60" value="3.070526007066111" />
-      <entry key="M2" value="6.976629993146718" />
-      <entry key="M5" value="17.019649094214575" />
-      <entry key="M10" value="26.13260505652536" />
-      <entry key="M15" value="31.35546828799342" />
-      <entry key="M30" value="41.33526617555512" />
-      <entry key="H1" value="52.76303939283928" />
-      <entry key="H2" value="62.73425369203451" />
-      <entry key="H4" value="69.53355191534186" />
-      <entry key="D1" value="76.4547737036825" />
-      <entry key="W1" value="77.77569741466537" />
+      <entry key="MS100" value="5.515519065405305E-7" />
+      <entry key="MS500" value="0.05601680970368914" />
+      <entry key="S2" value="0.5058737443350272" />
+      <entry key="S5" value="0.9601175965519684" />
+      <entry key="S10" value="1.4188581662288078" />
+      <entry key="S30" value="2.8450728045838924" />
+      <entry key="S60" value="4.773876935853625" />
+      <entry key="M2" value="7.7277966285522375" />
+      <entry key="M5" value="11.613058885283854" />
+      <entry key="M10" value="14.521846036563833" />
+      <entry key="M15" value="17.904785999382018" />
+      <entry key="M30" value="30.115638159125083" />
+      <entry key="H1" value="49.53087205486903" />
+      <entry key="H2" value="69.53787303438494" />
+      <entry key="H4" value="84.63507108376456" />
+      <entry key="D1" value="101.15646228903486" />
+      <entry key="W1" value="104.4386115389454" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -124,7 +122,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.com.intellij.jupyter.core.jupyter.settings.ui.JupyterNotebooksColorSettingsPage"
+    "settings.editor.selected.configurable": "preferences.lookFeel"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -153,7 +151,9 @@
       <workItem from="1796390375382" duration="1349000" />
       <workItem from="1796391852206" duration="818000" />
       <workItem from="1796392713369" duration="5266000" />
-      <workItem from="1796404007030" duration="4393000" />
+      <workItem from="1796404007030" duration="4831000" />
+      <workItem from="1796422117097" duration="3097000" />
+      <workItem from="1796468149093" duration="3801000" />
     </task>
     <task id="LOCAL-00001" summary="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
       <option name="closed" value="true" />
@@ -171,7 +171,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796396112306</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="feat: add tensor layout lesson and organize notebooks&#10;&#10;Move existing tutorial notebooks into `old_things`, add a ResNet transfer-learning example and `1.ipynb`, and update IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1796411296539</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796411296539</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -191,6 +199,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders" />
     <MESSAGE value="feat: add CNN training workflow to PyTorch notebook&#10;&#10;Add a tooth classifier, training step, and image augmentation pipeline; clean up comments in the feature-extractor example and update IDE workspace metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add CNN training workflow to PyTorch notebook&#10;&#10;Add a tooth classifier, training step, and image augmentation pipeline; clean up comments in the feature-extractor example and update IDE workspace metadata." />
+    <MESSAGE value="feat: add tensor layout lesson and organize notebooks&#10;&#10;Move existing tutorial notebooks into `old_things`, add a ResNet transfer-learning example and `1.ipynb`, and update IDE workspace metadata." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add tensor layout lesson and organize notebooks&#10;&#10;Move existing tutorial notebooks into `old_things`, add a ResNet transfer-learning example and `1.ipynb`, and update IDE workspace metadata." />
   </component>
 </project>
