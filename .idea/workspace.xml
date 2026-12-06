@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add weighted loss and AdamW lesson&#10;&#10;Teach class-weighted BCEWithLogitsLoss for imbalanced OPGs and configure AdamW for trainable parameters. Update IDE workspace metadata.">
-      <change afterPath="$PROJECT_DIR$/Module 4, Lesson 2.ipynb" afterDir="false" />
+    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add training and validation loops lesson&#10;&#10;Teach clean PyTorch epoch loops with optimizer updates, inference-mode validation, and verification checks. Update IDE workspace metadata.">
+      <change afterPath="$PROJECT_DIR$/Module 4, Lesson 3.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -37,61 +37,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0000000000000002" />
-      <entry key="M5" value="1.000001686422523" />
-      <entry key="M10" value="1.0042360548196927" />
-      <entry key="M15" value="1.0617434050889347" />
-      <entry key="M30" value="2.1449244716042593" />
-      <entry key="H1" value="8.179532535501142" />
-      <entry key="H2" value="27.464780172763515" />
-      <entry key="H4" value="66.49510778003452" />
-      <entry key="D1" value="169.49686867717864" />
-      <entry key="W1" value="202.74830529671357" />
+      <entry key="MS100" value="1.3617149743875863E-8" />
+      <entry key="MS500" value="0.02671881807085565" />
+      <entry key="S2" value="0.40725487145701217" />
+      <entry key="S5" value="0.878214646906911" />
+      <entry key="S10" value="1.756658732500422" />
+      <entry key="S30" value="5.068062618423309" />
+      <entry key="S60" value="7.96679357089987" />
+      <entry key="M2" value="10.410380794737511" />
+      <entry key="M5" value="12.39285248214829" />
+      <entry key="M10" value="13.16827447253886" />
+      <entry key="M15" value="13.493275227158586" />
+      <entry key="M30" value="14.820783405585756" />
+      <entry key="H1" value="20.914912687492592" />
+      <entry key="H2" value="40.16920970934789" />
+      <entry key="H4" value="79.18197183454153" />
+      <entry key="D1" value="182.37186451709945" />
+      <entry key="W1" value="215.7270872881826" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="6.673863035105606E-203" />
-      <entry key="S30" value="4.710103018624597E-68" />
-      <entry key="S60" value="2.8247684764992575E-34" />
-      <entry key="M2" value="2.3198714609284053E-17" />
-      <entry key="M5" value="3.344738118840839E-7" />
-      <entry key="M10" value="8.299086553462359E-4" />
-      <entry key="M15" value="0.011649803654857665" />
-      <entry key="M30" value="0.1960999896845916" />
-      <entry key="H1" value="1.1653411011218184" />
-      <entry key="H2" value="4.275013490837042" />
-      <entry key="H4" value="11.070104118897715" />
-      <entry key="D1" value="30.94862403772476" />
-      <entry key="W1" value="37.71447870573107" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000001644408312" />
+      <entry key="S2" value="1.0358098429073213" />
+      <entry key="S5" value="1.2639982003466308" />
+      <entry key="S10" value="1.513807551858311" />
+      <entry key="S30" value="1.8009403275565965" />
+      <entry key="S60" value="1.894952695708883" />
+      <entry key="M2" value="1.9460193949961506" />
+      <entry key="M5" value="1.9780479278402674" />
+      <entry key="M10" value="1.9897125699450213" />
+      <entry key="M15" value="2.0035144153643047" />
+      <entry key="M30" value="2.185870478984146" />
+      <entry key="H1" value="3.1439055110073575" />
+      <entry key="H2" value="6.238008649889978" />
+      <entry key="H4" value="13.022827893069897" />
+      <entry key="D1" value="32.926695544653505" />
+      <entry key="W1" value="39.71066247419889" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.966076154083181E-4" />
-      <entry key="MS500" value="0.20877197985709234" />
-      <entry key="S2" value="0.6759554165140629" />
-      <entry key="S5" value="0.8550021778919727" />
-      <entry key="S10" value="0.9246632781136995" />
-      <entry key="S30" value="0.9742293373140685" />
-      <entry key="S60" value="0.9870305655419535" />
-      <entry key="M2" value="0.9934941195306362" />
-      <entry key="M5" value="0.9973945630440983" />
-      <entry key="M10" value="1.0037503593225159" />
-      <entry key="M15" value="1.0724171918255594" />
-      <entry key="M30" value="2.339653195160709" />
-      <entry key="H1" value="9.3418854547963" />
-      <entry key="H2" value="31.73450038049564" />
-      <entry key="H4" value="77.55834321593916" />
-      <entry key="D1" value="200.44233771499884" />
-      <entry key="W1" value="240.4622375016171" />
+      <entry key="MS100" value="3.2707951680504005E-5" />
+      <entry key="MS500" value="0.13408507208249182" />
+      <entry key="S2" value="0.9097765808561562" />
+      <entry key="S5" value="1.784918669295572" />
+      <entry key="S10" value="2.9941169444717968" />
+      <entry key="S30" value="6.669721651901811" />
+      <entry key="S60" value="9.712857375149966" />
+      <entry key="M2" value="12.260735430644258" />
+      <entry key="M5" value="14.325679649779458" />
+      <entry key="M10" value="15.134007522060752" />
+      <entry key="M15" value="15.48039196286854" />
+      <entry key="M30" value="16.997435797818" />
+      <entry key="H1" value="24.051895796247805" />
+      <entry key="H2" value="46.399967885641566" />
+      <entry key="H4" value="92.1969567364058" />
+      <entry key="D1" value="215.29523972615354" />
+      <entry key="W1" value="255.4371793708012" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -103,26 +103,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "D:/Projects/torch_learning",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.com.intellij.jupyter.core.jupyter.settings.ui.JupyterNotebooksColorSettingsPage"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Projects/torch_learning&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.IDE.editor.colors.com.intellij.jupyter.core.jupyter.settings.ui.JupyterNotebooksColorSettingsPage&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\Projects\torch_learning\old_things" />
@@ -153,7 +153,8 @@
       <workItem from="1796422117097" duration="3097000" />
       <workItem from="1796468149093" duration="17162000" />
       <workItem from="1796491065070" duration="408000" />
-      <workItem from="1796539517100" duration="5250000" />
+      <workItem from="1796539517100" duration="5586000" />
+      <workItem from="1796557774509" duration="2528000" />
     </task>
     <task id="LOCAL-00001" summary="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
       <option name="closed" value="true" />
@@ -251,7 +252,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796544861614</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="feat: add training and validation loops lesson&#10;&#10;Teach clean PyTorch epoch loops with optimizer updates, inference-mode validation, and verification checks. Update IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1796555012168</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796555012168</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -280,6 +289,7 @@
     <MESSAGE value="feat: add timm transfer learning lesson&#10;&#10;Demonstrate adapting pretrained models for grayscale OPGs and add a placeholder for Module 3, Lesson 3. Update IDE workspace metadata." />
     <MESSAGE value="feat: complete timm transfer learning lesson&#10;&#10;Implement grayscale OPG classifiers with frozen ResNet18 backbones and trainable pathology heads. Update IDE workspace metadata." />
     <MESSAGE value="feat: add weighted loss and AdamW lesson&#10;&#10;Teach class-weighted BCEWithLogitsLoss for imbalanced OPGs and configure AdamW for trainable parameters. Update IDE workspace metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add weighted loss and AdamW lesson&#10;&#10;Teach class-weighted BCEWithLogitsLoss for imbalanced OPGs and configure AdamW for trainable parameters. Update IDE workspace metadata." />
+    <MESSAGE value="feat: add training and validation loops lesson&#10;&#10;Teach clean PyTorch epoch loops with optimizer updates, inference-mode validation, and verification checks. Update IDE workspace metadata." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add training and validation loops lesson&#10;&#10;Teach clean PyTorch epoch loops with optimizer updates, inference-mode validation, and verification checks. Update IDE workspace metadata." />
   </component>
 </project>
