@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add clinic AMP inference exercise&#10;&#10;Demonstrate single-patient OPG inference with evaluation mode, inference_mode, and autocast. Update IDE workspace metadata.">
-      <change afterPath="$PROJECT_DIR$/Module 4, Lesson 4.ipynb" afterDir="false" />
+    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add LR scheduling lesson and clinic AMP inference&#10;&#10;Teach CosineAnnealingLR scheduling and single-patient OPG inference with autocast. Update IDE workspace metadata.">
+      <change afterPath="$PROJECT_DIR$/Module 4, Lesson 5.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Module 4, Lesson 3.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Module 4, Lesson 3.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -155,7 +154,7 @@
       <workItem from="1796468149093" duration="17162000" />
       <workItem from="1796491065070" duration="408000" />
       <workItem from="1796539517100" duration="5586000" />
-      <workItem from="1796557774509" duration="6124000" />
+      <workItem from="1796557774509" duration="7087000" />
     </task>
     <task id="LOCAL-00001" summary="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
       <option name="closed" value="true" />
@@ -269,7 +268,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796565594088</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="feat: add LR scheduling lesson and clinic AMP inference&#10;&#10;Teach CosineAnnealingLR scheduling and single-patient OPG inference with autocast. Update IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1796570911603</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1796570911603</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -301,6 +308,8 @@
     <MESSAGE value="feat: add training and validation loops lesson&#10;&#10;Teach clean PyTorch epoch loops with optimizer updates, inference-mode validation, and verification checks. Update IDE workspace metadata." />
     <MESSAGE value="feat: add mixed-precision training lesson&#10;&#10;Teach CUDA autocast and GradScaler for faster, lower-memory OPG training with a verified training-step exercise. Update IDE workspace metadata." />
     <MESSAGE value="  &#10;feat: add clinic AMP inference exercise&#10;&#10;Demonstrate single-patient OPG inference with evaluation mode, inference_mode, and autocast. Update IDE workspace metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="  &#10;feat: add clinic AMP inference exercise&#10;&#10;Demonstrate single-patient OPG inference with evaluation mode, inference_mode, and autocast. Update IDE workspace metadata." />
+    <MESSAGE value="feat: add clinic AMP inference exercise&#10;&#10;Demonstrate single-patient OPG inference with evaluation mode, inference_mode, and autocast. Update IDE workspace metadata." />
+    <MESSAGE value="feat: add LR scheduling lesson and clinic AMP inference&#10;&#10;Teach CosineAnnealingLR scheduling and single-patient OPG inference with autocast. Update IDE workspace metadata." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add LR scheduling lesson and clinic AMP inference&#10;&#10;Teach CosineAnnealingLR scheduling and single-patient OPG inference with autocast. Update IDE workspace metadata." />
   </component>
 </project>
