@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add augmentation and CNN lessons&#10;&#10;Complete the clinic OPG preprocessing exercise and add a placeholder for Module 3, Lesson 2. Update IDE workspace metadata.">
+    <list default="true" id="11e3d5e3-2867-4719-adef-2f18af405b2b" name="Changes" comment="feat: add timm transfer learning lesson&#10;&#10;Demonstrate adapting pretrained models for grayscale OPGs and add a placeholder for Module 3, Lesson 3. Update IDE workspace metadata.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Module 3, Lesson 2.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Module 3, Lesson 2.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Module 3, Lesson 3.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Module 3, Lesson 3.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -120,7 +120,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.com.intellij.jupyter.core.jupyter.settings.ui.JupyterNotebooksColorSettingsPage"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -151,7 +151,9 @@
       <workItem from="1796392713369" duration="5266000" />
       <workItem from="1796404007030" duration="4831000" />
       <workItem from="1796422117097" duration="3097000" />
-      <workItem from="1796468149093" duration="16871000" />
+      <workItem from="1796468149093" duration="17162000" />
+      <workItem from="1796491065070" duration="408000" />
+      <workItem from="1796539517100" duration="1133000" />
     </task>
     <task id="LOCAL-00001" summary="feat: add initial Jupyter notebooks for PyTorch datasets and dataloaders">
       <option name="closed" value="true" />
@@ -217,7 +219,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796488122951</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="feat: add timm transfer learning lesson&#10;&#10;Demonstrate adapting pretrained models for grayscale OPGs and add a placeholder for Module 3, Lesson 3. Update IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1796490897611</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796490897611</updated>
+    </task>
+    <task id="LOCAL-00010" summary="feat: add timm transfer learning lesson&#10;&#10;Demonstrate adapting pretrained models for grayscale OPGs and add a placeholder for Module 3, Lesson 3. Update IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1796490980392</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796490980392</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -243,6 +261,7 @@
     <MESSAGE value="feat: add DataLoader performance lesson&#10;&#10;Add OPG batching examples covering worker settings, pinned memory, dropped batches, and non-blocking GPU transfers. Update IDE workspace metadata." />
     <MESSAGE value="  &#10;feat: add augmentation and CNN lessons&#10;&#10;Complete the clinic OPG preprocessing exercise and add a placeholder for Module 3, Lesson 2. Update IDE workspace metadata." />
     <MESSAGE value="feat: add augmentation and CNN lessons&#10;&#10;Complete the clinic OPG preprocessing exercise and add a placeholder for Module 3, Lesson 2. Update IDE workspace metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add augmentation and CNN lessons&#10;&#10;Complete the clinic OPG preprocessing exercise and add a placeholder for Module 3, Lesson 2. Update IDE workspace metadata." />
+    <MESSAGE value="feat: add timm transfer learning lesson&#10;&#10;Demonstrate adapting pretrained models for grayscale OPGs and add a placeholder for Module 3, Lesson 3. Update IDE workspace metadata." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add timm transfer learning lesson&#10;&#10;Demonstrate adapting pretrained models for grayscale OPGs and add a placeholder for Module 3, Lesson 3. Update IDE workspace metadata." />
   </component>
 </project>
